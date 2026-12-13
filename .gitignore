@@ -66,3 +66,6 @@ yarn-error.log*
 *.log
 *.tmp
 *.bak
+
+# MetaHuman Body Tracker - Oversized AI Model
+/Plugins/Marketplace/MetaHumanBodyTracker/Content/Models/Offline/ViTPose.uasset
